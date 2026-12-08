@@ -606,13 +606,15 @@ details > summary { color: $wfrc-h1; font-family: $headings-font-family; font-we
 // The ridge is a CSS mask filled with the footer color, so one rule serves both modes.
 // It is traced from the wfrc.utah.gov footer skyline by scripts/trace-ridge.py (snow patches
 // filled in); re-run it with a new screenshot and --write to change the shape.
-// The viewBox height (120) must match the ::before height below.
+// The viewBox is 1200x120 (10:1). The ::before height is min(120px, 10vw) so that ratio holds
+// on narrow screens; the ridge shrinks with the width instead of turning into steep spikes.
 // ridge:begin (generated, do not edit by hand)
 $wfrc-ridge-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0 120V69.9L24.6 79.9L38.3 82L56.4 93.7L72.2 109.5L80.9 111.9L106.2 96L127.2 75.9L157.5 69.7L177.7 57.2L199.4 51.2L213.1 50.6L229 54.9L247.1 35.2L262.3 44.6L278.9 42.4L299.1 60.6L312.8 60L335.9 67.1L358.3 88L365.6 90.4L381.5 80.6L396.6 84.3L409.6 74.5L422.6 69.4L447.2 41.2L455.9 42.2L468.2 50.6L473.2 51.4L488.4 29.2L495.6 24.3L505.7 22.8L532.5 31.9L563.5 6.2L592.4 6.5L607.6 1L653.8 37.8L696.4 60.6L718.1 85.7L741.2 94.2L756.4 87.4L774.5 84.8L808.4 54.2L823.6 47.3L830.8 49.7L845.3 63.9L851.8 66.6L870.6 59.9L905.2 64.9L924.7 54.4L931.2 57.1L945 70.2L950 69.9L960.1 62.2L965.9 61L988.3 73.2L999.2 76.5L1012.9 76.2L1029.5 66.6L1035.3 65.7L1064.2 79.6L1078.6 82L1096.7 93.7L1111.9 109L1119.1 112L1126.3 110L1145.8 96.6L1166.8 76.3L1200 69.7V120z'/%3E%3C/svg%3E");
 // ridge:end
 footer.footer {
   position: relative;
-  margin-top: 4rem;
+  // At least as tall as the ridge, so the artwork never covers the page content above it.
+  margin-top: max(4rem, min(120px, 10vw));
   border-top: 0;
   background: $wfrc-footer-bg;
   color: $wfrc-footer-ink;
@@ -622,14 +624,15 @@ footer.footer {
     position: absolute;
     left: 0;
     right: 0;
-    top: -119px;
-    height: 120px;
+    top: calc(1px - min(120px, 10vw));   // keeps a 1px overlap with the footer
+    height: min(120px, 10vw);
     background: $wfrc-footer-bg;
     pointer-events: none;
     -webkit-mask: $wfrc-ridge-mask bottom / 100% 100% no-repeat;
             mask: $wfrc-ridge-mask bottom / 100% 100% no-repeat;
   }
-  .nav-footer { padding-block: 1.25rem; }
+  // Icons and links always paint above the ridge artwork, at any width.
+  .nav-footer { position: relative; z-index: 1; padding-block: 1.25rem; }
   .nav-footer a, .nav-footer .nav-link { color: $wfrc-footer-link; text-decoration: none; &:hover { color: #fff; text-decoration: underline; } }
   .nav-footer i, .nav-footer-center .bi { color: $wfrc-footer-link !important; &:hover { color: #fff !important; } }
 }
