@@ -11,7 +11,7 @@ project:
 
 website:
   # Paths in this file must include the _extensions folder path
-  # favicon: "_extensions/WFRCAnalytics/wfrc-brand/assets/logo/abbreviated/WFRC_logo_abbreviated_color_transparent.png"
+  favicon: "_extensions/WFRCAnalytics/wfrc-brand/assets/logo/WFRC_favicon_square.png"
 
   # Social cards use one fixed WFRC image. Left to itself, Quarto picks the first figure on the page
   # and, when that figure's alt text contains a "%", warns `Invalid URI '...' in attribute 'alt'`
@@ -92,31 +92,34 @@ website:
   # maintained on wfrcanalytics.github.io, so no site has to carry (or keep in step) its own copy.
   page-footer:
     left: "© {{< year >}} [Wasatch Front Regional Council](https://wfrc.utah.gov/)"
-    center:
-      - icon: github
-        href: https://github.com/WFRCAnalytics/
-        aria-label: GitHub
-        target: _blank
-      - icon: facebook
-        href: https://www.facebook.com/WasatchFrontRegionalCouncil/
-        aria-label: Facebook
-        target: _blank
-      - icon: twitter-x
-        href: https://twitter.com/wasatchcouncil/
-        aria-label: X (Twitter)
-        target: _blank
-      - icon: instagram
-        href: https://www.instagram.com/wasatchfrontregionalcouncil/
-        aria-label: Instagram
-        target: _blank
-      - icon: linkedin
-        href: https://www.linkedin.com/company/wasatch-front-regional-council/
-        aria-label: LinkedIn
-        target: _blank
-      - icon: youtube
-        href: https://www.youtube.com/user/wfrcvideo/
-        aria-label: YouTube
-        target: _blank
+    # Center footer links hidden (the navbar already links to GitHub). Uncomment to restore;
+    # the other social links below are also commented out.
+    # center:
+    #   - icon: github
+    #     href: https://github.com/WFRCAnalytics/
+    #     aria-label: GitHub
+    #     target: _blank
+      # Other social links hidden (kept for easy restore): uncomment to show them again.
+      # - icon: facebook
+      #   href: https://www.facebook.com/WasatchFrontRegionalCouncil/
+      #   aria-label: Facebook
+      #   target: _blank
+      # - icon: twitter-x
+      #   href: https://twitter.com/wasatchcouncil/
+      #   aria-label: X (Twitter)
+      #   target: _blank
+      # - icon: instagram
+      #   href: https://www.instagram.com/wasatchfrontregionalcouncil/
+      #   aria-label: Instagram
+      #   target: _blank
+      # - icon: linkedin
+      #   href: https://www.linkedin.com/company/wasatch-front-regional-council/
+      #   aria-label: LinkedIn
+      #   target: _blank
+      # - icon: youtube
+      #   href: https://www.youtube.com/user/wfrcvideo/
+      #   aria-label: YouTube
+      #   target: _blank
     right:
       - text: Contact
         aria-label: Contact
