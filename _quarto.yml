@@ -14,7 +14,7 @@ metadata-files:
   - _extensions/WFRCAnalytics/wfrc-brand/wfrc-shared.yml
 
 website:
-  title: "Analytics"
+  title: "WFRC Analytics"
   description: The Wasatch Front Regional Council builds consensus and enhances quality of life by developing and implementing visions and plans for a well-functioning multi-modal transportation system, livable communities, a strong economy, and a healthy environment.
   favicon: 'assets/logo/abbreviated/WFRC_logo_abbreviated_color_transparent.png'
   site-url: 'https://wfrcanalytics.github.io'
@@ -40,6 +40,7 @@ website:
     keyboard-shortcut: []
 
   navbar:
+    title: false
     tools:
       - icon: search
         text: Search
