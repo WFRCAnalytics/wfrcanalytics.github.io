@@ -50,23 +50,6 @@ Maps and charts for exploring travel demand model results: roadways, transit, mo
 :::
 :::
 
-::: {.feature-card .banner-mid}
-::: {.feature-banner .has-shot style="background-image:url('assets/shots/WF-TDM-Calibration.jpg')"}
-:::
-
-::: {.feature-body}
-[Model]{.wfrc-chip}
-
-### TDM Calibration Reports
-
-Calibration scripts, configurations and targets for the model, tied to a pinned model version for reproducibility.
-
-::: {.feature-actions}
-[Open](https://wfrcanalytics.github.io/WF-TDM-Calibration/){.btn .btn-primary .btn-sm target="_blank"} [Details](tools/WF-TDM-Calibration.qmd){.btn .btn-outline-primary .btn-sm}
-:::
-:::
-:::
-
 ::: {.feature-card .banner-navy}
 ::: {.feature-banner .has-shot style="background-image:url('assets/shots/APP-Commute-Explorer.jpg')"}
 :::
@@ -131,6 +114,23 @@ This repo brings together the ATO and VMT data from all the models in the state 
 
 ::: {.feature-actions}
 [Open](https://wfrcanalytics.github.io/MAP-Statewide-ATO-VMT/){.btn .btn-primary .btn-sm target="_blank"} [Details](tools/MAP-Statewide-ATO-VMT.qmd){.btn .btn-outline-primary .btn-sm}
+:::
+:::
+:::
+
+::: {.feature-card .banner-navy}
+::: {.feature-banner .has-shot style="background-image:url('assets/shots/APP-WFRC-Commute-Patterns.jpg')"}
+:::
+
+::: {.feature-body}
+[App]{.wfrc-chip}
+
+### Commute Patterns Map
+
+An interactive WebAssembly-powered map for exploring commute flow patterns across the Wasatch Front region, built on open-source tools and hosted on...
+
+::: {.feature-actions}
+[Open](https://wfrc.utah.gov/maps/regional-commuter-flows/){.btn .btn-primary .btn-sm target="_blank"} [Details](tools/APP-WFRC-Commute-Patterns.qmd){.btn .btn-outline-primary .btn-sm}
 :::
 :::
 :::

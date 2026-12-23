@@ -24,11 +24,6 @@
   "lastPush": "2026-10-23",
   "url": "https://wfrcanalytics.github.io/APP-wftdm-dashboard/"
  },
- "DATA-Commercial-Vehicle-Observed-for-TDM": {
-  "captured": "2026-10-26T05:32:17.875Z",
-  "lastPush": "2026-07-28",
-  "url": "https://wfrcanalytics.github.io/DATA-Commercial-Vehicle-Observed-for-TDM/"
- },
  "GIS-adhoc-analyses": {
   "captured": "2026-10-26T05:32:23.100Z",
   "lastPush": "2026-10-13",
@@ -104,11 +99,6 @@
   "lastPush": "2026-01-29",
   "url": "https://wfrcanalytics.github.io/TDM-VAL-TrafficVolume-CCS/"
  },
- "WF-TDM-Calibration": {
-  "captured": "2026-10-26T05:34:32.791Z",
-  "lastPush": "2026-10-21",
-  "url": "https://wfrcanalytics.github.io/WF-TDM-Calibration/"
- },
  "WF-TDM-Runs": {
   "captured": "2026-10-26T05:34:37.749Z",
   "lastPush": "2026-10-21",
@@ -163,5 +153,25 @@
   "captured": "2026-11-04T20:13:16.183Z",
   "lastPush": "2026-11-03",
   "url": "https://wfrcanalytics.github.io/APP-synthetic-data-generator/"
+ },
+ "DATA-Observed-VMT-by-Vehicle-Type-for-TDM": {
+  "captured": "2026-12-23T03:52:58.819Z",
+  "lastPush": "2026-12-12",
+  "url": "https://wfrcanalytics.github.io/DATA-Observed-VMT-by-Vehicle-Type-for-TDM/"
+ },
+ "TDM-INP-Roadway-Capacity": {
+  "captured": "2026-12-23T03:53:03.794Z",
+  "lastPush": "2026-11-23",
+  "url": "https://wfrcanalytics.github.io/TDM-INP-Roadway-Capacity/"
+ },
+ "wf-tdm-brand": {
+  "captured": "2026-12-23T03:53:09.194Z",
+  "lastPush": "2026-12-14",
+  "url": "https://wfrcanalytics.github.io/wf-tdm-brand/"
+ },
+ "WF-TDM-Practice-Guide": {
+  "captured": "2026-12-23T03:53:14.423Z",
+  "lastPush": "2026-12-21",
+  "url": "https://wfrcanalytics.github.io/WF-TDM-Practice-Guide/"
  }
 }

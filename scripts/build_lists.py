@@ -197,10 +197,11 @@ def tool_pages(catalog):
     wanted = set()
     for tid, d in DETAILS.items():
         e = by_id[tid]
-        assert e.get("url") and not e["internal"], f"{tid}: detail pages are for live public tools"
+        private = e["internal"]    # page stays, marked Internal, without links to a site nobody can open
+        assert private or e.get("url"), f"{tid}: a public tool needs a live site to have a detail page"
         wanted.add(f"{tid}.qmd")
         shot = ROOT / "assets" / "shots" / f"{tid}.jpg"
-        has_shot = shot.exists() and not e.get("no-shot")
+        has_shot = shot.exists() and not e.get("no-shot") and not private
         year = str(e["last-push"])[:4]
         lines = ["---", f"title: {json.dumps(e['title'])}", f"description: {json.dumps(d['question'])}", "toc: false"]
         if has_shot:
@@ -208,22 +209,29 @@ def tool_pages(catalog):
         lines += ["---", ""]
         if has_shot:
             lines += [f"[![](../assets/shots/{tid}.jpg){{.tool-shot fig-alt=\"Screenshot of {e['title']}; opens the tool in a new tab\"}}]({e['url']}){{target=_blank}}", ""]
-        lines += [f"[{{{{< fa arrow-up-right-from-square >}}}} Open the tool]({e['url']}){{.btn .btn-primary target=_blank}} "
+        if private:
+            lines += ["::: {.callout-note}", "## Internal",
+                      "This repository is private. The link below opens only for people with WFRC GitHub access.", ":::", ""]
+        open_btn = "" if private else f"[{{{{< fa arrow-up-right-from-square >}}}} Open the tool]({e['url']}){{.btn .btn-primary target=_blank}} "
+        lines += [open_btn +
                   f"[{{{{< fa brands github >}}}} Source code]({e['repo']}){{.btn .btn-outline-primary target=_blank}}", "",
                   "## What it answers", "", f"**{d['question']}**", "", f"*For:* {d['audience']}", "",
                   "## What is inside", ""]
         lines += [f"- {x}" for x in d["inside"]] + ["", "## Where the data comes from", ""]
         lines += [f"- {x}" for x in d["data"]] + ["", "## About this tool", "",
                   "| | |", "|---|---|",
-                  f"| Type | {KIND_LABEL[e['kind']]} |", f"| Status | Live |",
+                  f"| Type | {KIND_LABEL[e['kind']]} |", f"| Status | {'Internal (private repository)' if private else 'Live'} |",
                   f"| Last updated | {long_date(e['last-push'])} (latest change to the source code) |",
                   "| Terms | WFRC's material is licensed CC BY 4.0; data from other sources keeps its own terms. "
-                  "See the [terms of use](../terms/index.qmd). |", "",
-                  "## How to cite", "", "::: {.cite}",
-                  f"Wasatch Front Regional Council. ({year}). *{e['title']}* [Online tool]. {e['url']}", ":::", "",
-                  "## Questions or problems?", "",
-                  f"{{{{< fa envelope >}}}} Email [analytics@wfrc.utah.gov](mailto:analytics@wfrc.utah.gov) or {{{{< fa bug >}}}} [open an issue]({e['repo']}/issues){{target=_blank}} "
-                  "on the source repository. See also [all apps and maps](../explore/index.qmd).", ""]
+                  "See the [terms of use](../terms/index.qmd). |", ""]
+        if not private:
+            lines += ["## How to cite", "", "::: {.cite}",
+                      f"Wasatch Front Regional Council. ({year}). *{e['title']}* [Online tool]. {e['url']}", ":::", ""]
+        issue = "" if private else (f" or {{{{< fa bug >}}}} [open an issue]({e['repo']}/issues){{target=_blank}} "
+                                    "on the source repository")
+        lines += ["## Questions or problems?", "",
+                  f"{{{{< fa envelope >}}}} Email [analytics@wfrc.utah.gov](mailto:analytics@wfrc.utah.gov){issue}. "
+                  "See also [all apps and maps](../explore/index.qmd).", ""]
         (out_dir / f"{tid}.qmd").write_text(NL.join(lines), encoding="utf-8")
     for old in out_dir.glob("*.qmd"):          # a tool dropped from tool-details.yml loses its page
         if old.name not in wanted:
