@@ -65,6 +65,8 @@
   status: live
   internal: false
   repo: https://github.com/WFRCAnalytics/APP-Community-Profiles
+  shot-click: .driver-popover-close-btn
+  shot-wait: 12000
   url: https://wfrcanalytics.github.io/APP-Community-Profiles/
   featured: false
   include: true
