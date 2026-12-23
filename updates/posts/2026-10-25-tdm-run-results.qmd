@@ -10,4 +10,4 @@ The [TDM run results site](https://wfrcanalytics.github.io/WF-TDM-Runs/){target=
 
 Each run records the model version, settings and outputs that produced it, so results can be reproduced. Other run sets on the site cover accessible jobs, a household location burden index and several commute-shortening sensitivity tests.
 
-For model documentation of record, see the [Travel Demand Model](../../models/tdm.qmd) page.
+For the official model documentation, see the [Travel Demand Model](../../models/tdm.qmd) page.

@@ -4,7 +4,7 @@ description: "Three models describe how the Wasatch Front region lives, works an
 toc: false
 ---
 
-WFRC and its partners maintain three planning models. They are developed in the open, and the pages below explain what each one does and where to find its documentation.
+We, along with our partners, maintain three planning models. They are developed in the open, and the pages below explain what each one does and where to find its documentation.
 
 ::: {.wfrc-blocks}
 ::: {.wfrc-block}
@@ -58,10 +58,10 @@ The Real-Estate Market Model's household and job projections drive trip generati
 
 ## Coming next: an activity-based model
 
-WFRC began an implementation project for an Activity-Based Model (ABM) in March 2026, expected to take about three years. It is not available yet. See the [WFRC models page](https://wfrc.utah.gov/resources/models-and-forecasting/){target="_blank"} for updates.
+Work to implement an Activity-Based Model (ABM) began in March 2026 and is expected to take about three years. The model is not available yet. See our [Models and Forecasting page](https://wfrc.utah.gov/resources/models-and-forecasting/){target="_blank"} for updates.
 
 ## Looking for something specific?
 
-- The full documentation of record for every travel demand model version is on the [WFRC documentation site](https://wfrc.utah.gov/wftdm-docs/){target="_blank"}.
+- The official documentation for every travel demand model version is on the [documentation site](https://wfrc.utah.gov/wftdm-docs/){target="_blank"}.
 - Browse the apps built on these models in [Explore](../explore/index.qmd), or the supporting reports in [Reports & methods](../reports/index.qmd).
 - To use a model, see [Get the model](get-the-model.qmd). To discuss a study, [contact the team](../contact/index.qmd).

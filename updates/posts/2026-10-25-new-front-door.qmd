@@ -5,7 +5,7 @@ date: 2026-10-25
 categories: [site]
 ---
 
-WFRC Analytics works across many repositories, apps and reports. This site is the front door to all of it.
+Our work is spread across many repositories, apps and reports. This site is the front door to all of it.
 
 - **[Explore](../../explore/index.qmd)** lists the live apps and maps, such as the commute flow explorers and the housing access calculator.
 - **[Models](../../models/index.qmd)** explains the Travel Demand, Real-Estate Market and Bike Demand models, with current releases and links to full documentation.

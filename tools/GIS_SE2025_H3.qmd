@@ -23,7 +23,7 @@ image: ../assets/shots/GIS_SE2025_H3.jpg
 
 ## Where the data comes from
 
-- WFRC's SE 2025 socioeconomic data for the WFRC and MAG region.
+- Our SE 2025 socioeconomic data for the WFRC and MAG region.
 
 ## About this tool
 

@@ -19,7 +19,7 @@ listing:
     page-size: 15
 ---
 
-The WF TDM is a regional model of how people travel. Planners use it to test transportation investments and policies, and to support the Regional Transportation Plan. WFRC and the Mountainland Association of Governments (MAG) develop and maintain it together.
+The WF TDM is a regional model of how people travel. Planners use it to test transportation investments and policies, and to support the Regional Transportation Plan. We, along with our partners at the Mountainland Association of Governments (MAG), develop and maintain it.
 
 ::: {.wfrc-keyfacts}
 ::: {}
@@ -36,9 +36,15 @@ model partners
 :::
 :::
 
+## What is in the model
+
+This is a modified four-step, trip-based model with a travel-time feedback loop. It forecasts traffic volumes and transit ridership through 2050.
+
+Each release includes networks for base, existing and future years. They reflect funded Transportation Improvement Program projects and the adopted Regional Transportation Plans, both fiscally constrained and needs-based, with matching socioeconomic projections for the WFRC area.
+
 ## Documentation
 
-Documentation of record lives on the WFRC site, with a page for every version.
+Every version has its own page on the official documentation site.
 
 - {{< fa file-lines >}} [Documentation for all versions](https://wfrc.utah.gov/wftdm-docs/){target="_blank"}
 - Version 9.x documents: a *What's New* document describing changes since the last release, and a *Model Validation Report* covering trip generation, distribution, mode choice and highway assignment.
@@ -50,7 +56,7 @@ Documentation of record lives on the WFRC site, with a page for every version.
 
 ## Getting the model
 
-Model files are shared by request through a private GitHub repository, after you read the release letter and talk to WFRC or MAG staff about your planned use. The [Get the model](get-the-model.qmd) guide walks through it step by step.
+Model files are shared by request through a private GitHub repository, after you read the release letter and talk to us or MAG about your planned use. The [Get the model](get-the-model.qmd) guide walks through it step by step.
 
 ## Reproducible runs and calibration
 

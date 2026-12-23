@@ -6,7 +6,7 @@ categories: [apps, commuting]
 draft: true
 ---
 
-WFRC maintains two interactive commute-flow tools built on the same Census LODES data. They answer different questions.
+We maintain two interactive commute-flow tools built on the same Census LODES data. They answer different questions.
 
 **Use [Commute Patterns](https://wfrcanalytics.github.io/APP-WFRC-Commute-Patterns/){target="_blank"}** when your question is about a named place: cities, counties and legislative districts. It shows commute mode, travel time, distance bands and industry mix for one zone at a time.
 

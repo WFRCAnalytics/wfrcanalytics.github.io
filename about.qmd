@@ -6,11 +6,11 @@ image: false
 
 ## Who we are
 
-The [Wasatch Front Regional Council](https://wfrc.utah.gov/){target="_blank"} (WFRC) is the Metropolitan Planning Organization for the Salt Lake and Ogden-Layton urban areas. It serves six counties: Box Elder, Davis, Morgan, Salt Lake, Tooele and Weber.
+We are the analytics team at the [Wasatch Front Regional Council](https://wfrc.utah.gov/){target="_blank"} (WFRC), the Metropolitan Planning Organization for the Salt Lake and Ogden-Layton urban areas. WFRC serves six counties: Box Elder, Davis, Morgan, Salt Lake, Tooele and Weber.
 
-WFRC's mission is to *build consensus and enhance quality of life by developing and implementing visions and plans for a well-functioning multi-modal transportation system, livable communities, a strong economy, and a healthy environment.*
+The agency's mission is to *build consensus and enhance quality of life by developing and implementing visions and plans for a well-functioning multi-modal transportation system, livable communities, a strong economy, and a healthy environment.*
 
-The Analytics team builds the data, models and tools that give those plans a quantitative foundation.
+We build the data, models and tools that give those plans a quantitative foundation.
 
 ## What we do
 
@@ -18,7 +18,7 @@ The Analytics team builds the data, models and tools that give those plans a qua
 ::: {.wfrc-block}
 ### Models
 
-We maintain the Travel Demand Model together with the Mountainland Association of Governments, plus the Real-Estate Market Model and the Bike Demand Model.
+We, along with our partners at the Mountainland Association of Governments, maintain the Travel Demand Model. We also maintain the Real-Estate Market Model and the Bike Demand Model.
 
 [See the models](models/index.qmd){.btn .btn-sm}
 :::
@@ -84,4 +84,4 @@ Our models and tools draw on data from these providers.
 
 ## Get in touch
 
-For model access, data requests or help with a planning study, see the [contact page](contact/index.qmd). For general WFRC programs and services, visit [wfrc.utah.gov](https://wfrc.utah.gov/){target="_blank"}.
+For model access, data requests or help with a planning study, see the [contact page](contact/index.qmd). For our agency's other programs and services, visit [wfrc.utah.gov](https://wfrc.utah.gov/){target="_blank"}.

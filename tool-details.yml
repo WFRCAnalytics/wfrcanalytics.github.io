@@ -95,7 +95,7 @@ MAP-Housing-ATO-Calculator-Updated:
     - You choose which factors matter to your community and weight them; the map re-scores every parcel and hexagon.
     - Reference layers for Wasatch Choice Centers and Opportunity Zones, which are shown but not scored.
   data:
-    - Jobs reachable by car and by transit from the WFRC Access to Opportunities data.
+    - Jobs reachable by car and by transit from our Access to Opportunities data.
     - Proximity to transit stops, freeway exits, bike lanes and trails, childcare, healthcare, education, grocery stores, community centers and parks.
 
 GIS_SE2025_H3:
@@ -106,7 +106,7 @@ GIS_SE2025_H3:
     - A supplementary Rental Housing Attainability Index developed by Cascadia Partners with WFRC and UTA.
     - Each measure at two hexagon sizes (H3 levels 8 and 9), smoothed and raw.
   data:
-    - WFRC's SE 2025 socioeconomic data for the WFRC and MAG region.
+    - Our SE 2025 socioeconomic data for the WFRC and MAG region.
 
 MAP-Statewide-ATO-VMT:
   question: How do access to opportunities and vehicle miles traveled compare across all of Utah's travel models?

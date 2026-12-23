@@ -29,7 +29,7 @@ Explore the travel demand, real-estate market and bike demand models that inform
 :::
 
 ::: {.callout-note}
-## Looking for everything WFRC publishes?
+## Looking for all our maps and data?
 
 This site documents a selection of our work, including the code and methods behind it. For all public maps and webapps, visit [maps.wfrc.utah.gov](https://maps.wfrc.utah.gov/){target="_blank"}. For all public datasets, visit [data.wfrc.utah.gov](https://data.wfrc.utah.gov/){target="_blank"}.
 :::
@@ -44,7 +44,7 @@ This site documents a selection of our work, including the code and methods behi
 ::: {.wfrc-block}
 ### Travel Demand Model
 
-Forecasts travel on the region's roads and transit. Documentation of record for every version lives on the WFRC site.
+Forecasts travel on the region's roads and transit. Documentation is available online for every version.
 
 [{{< fa circle-info >}} Overview](models/tdm.qmd){.btn .btn-sm} [{{< fa file-lines >}} Documentation](https://wfrc.utah.gov/wftdm-docs/){.btn .btn-sm .btn-outline-light target="_blank"}
 :::
