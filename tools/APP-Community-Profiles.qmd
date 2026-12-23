@@ -1,0 +1,51 @@
+---
+title: "Community Profiles"
+description: "What do the numbers say about my community, and how does it compare with other places?"
+toc: false
+image: ../assets/shots/APP-Community-Profiles.jpg
+---
+
+[![](../assets/shots/APP-Community-Profiles.jpg){.tool-shot fig-alt="Screenshot of Community Profiles; opens the tool in a new tab"}](https://wfrcanalytics.github.io/APP-Community-Profiles/){target=_blank}
+
+[{{< fa arrow-up-right-from-square >}} Open the tool](https://wfrcanalytics.github.io/APP-Community-Profiles/){.btn .btn-primary target=_blank} [{{< fa brands github >}} Source code](https://github.com/WFRCAnalytics/APP-Community-Profiles){.btn .btn-outline-primary target=_blank}
+
+## What it answers
+
+**What do the numbers say about my community, and how does it compare with other places?**
+
+*For:* Local governments, planners and residents who want facts and figures for a city, a county or a WFRC planning area.
+
+## What is inside
+
+- Profiles for the region, metropolitan and rural planning areas, workshop areas, counties and cities, with a second area alongside for comparison.
+- Screens for people, housing, the economy and getting around, plus a table of indicators and a map.
+- Progress on the Wasatch Choice measures, and population, household and job projections.
+- Trends over time, with margins of error on survey estimates and a label showing whether each value was published, added up or estimated.
+- A PDF report or poster for the area on screen, a table view for every chart, and a link that saves your view.
+- The app is marked as a draft, so its content and figures may still change.
+
+## Where the data comes from
+
+- US Census Bureau American Community Survey 5-year estimates, Decennial Census, population estimates and LEHD LODES 8 job and commute data.
+- Population estimates and projections to 2065 from the Kem C. Gardner Policy Institute.
+- Our Regional Transportation Plan projections to 2050, Wasatch Choice measures, Housing Unit Inventory and planning area boundaries.
+- Employment and wages from the US Bureau of Labor Statistics and the US Bureau of Economic Analysis.
+
+## About this tool
+
+| | |
+|---|---|
+| Type | App |
+| Status | Live |
+| Last updated | December 21, 2026 (latest change to the source code) |
+| Terms | WFRC's material is licensed CC BY 4.0; data from other sources keeps its own terms. See the [terms of use](../terms/index.qmd). |
+
+## How to cite
+
+::: {.cite}
+Wasatch Front Regional Council. (2026). *Community Profiles* [Online tool]. https://wfrcanalytics.github.io/APP-Community-Profiles/
+:::
+
+## Questions or problems?
+
+{{< fa envelope >}} Email [analytics@wfrc.utah.gov](mailto:analytics@wfrc.utah.gov) or {{< fa bug >}} [open an issue](https://github.com/WFRCAnalytics/APP-Community-Profiles/issues){target=_blank} on the source repository. See also [all apps and maps](../explore/index.qmd).

@@ -51,6 +51,22 @@ WF-TDM-Calibration:
   data:
     - Calibration scripts, configurations and targets, run against a fixed version of the travel demand model.
 
+APP-Community-Profiles:
+  question: What do the numbers say about my community, and how does it compare with other places?
+  audience: Local governments, planners and residents who want facts and figures for a city, a county or a WFRC planning area.
+  inside:
+    - Profiles for the region, metropolitan and rural planning areas, workshop areas, counties and cities, with a second area alongside for comparison.
+    - Screens for people, housing, the economy and getting around, plus a table of indicators and a map.
+    - Progress on the Wasatch Choice measures, and population, household and job projections.
+    - Trends over time, with margins of error on survey estimates and a label showing whether each value was published, added up or estimated.
+    - A PDF report or poster for the area on screen, a table view for every chart, and a link that saves your view.
+    - The app is marked as a draft, so its content and figures may still change.
+  data:
+    - US Census Bureau American Community Survey 5-year estimates, Decennial Census, population estimates and LEHD LODES 8 job and commute data.
+    - Population estimates and projections to 2065 from the Kem C. Gardner Policy Institute.
+    - Our Regional Transportation Plan projections to 2050, Wasatch Choice measures, Housing Unit Inventory and planning area boundaries.
+    - Employment and wages from the US Bureau of Labor Statistics and the US Bureau of Economic Analysis.
+
 APP-Commute-Explorer:
   question: How do workers flow between places I choose to compare?
   audience: Planners, researchers and anyone studying commutes around a transit stop, job center or catchment area.
