@@ -40,7 +40,7 @@ model partners
 
 This is a modified four-step, trip-based model with a travel-time feedback loop. It forecasts traffic volumes and transit ridership through 2050.
 
-Each release includes networks for base, existing and future years. They reflect funded Transportation Improvement Program projects and the adopted Regional Transportation Plans, both fiscally constrained and needs-based, with matching socioeconomic projections for the WFRC area.
+It includes road and transit networks for base, existing and future years. They reflect funded Transportation Improvement Program projects, the fiscally constrained and needs-based projects in the adopted Regional Transportation Plans, and plan amendments to date. For the WFRC area, socioeconomic projections are included for both the fiscally constrained and needs-based scenarios.
 
 ## Documentation
 
@@ -56,7 +56,7 @@ Every version has its own page on the official documentation site.
 
 ## Getting the model
 
-Model files are shared by request through a private GitHub repository, after you read the release letter and talk to us or MAG about your planned use. The [Get the model](get-the-model.qmd) guide walks through it step by step.
+Model files are shared by request through a private GitHub repository. Users accept a release letter, and we encourage them to meet with us or MAG before applying the model. The [Get the model](get-the-model.qmd) guide walks through it step by step.
 
 ## Reproducible runs and calibration
 

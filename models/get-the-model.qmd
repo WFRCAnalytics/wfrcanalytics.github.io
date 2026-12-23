@@ -3,47 +3,59 @@ title: "Get the model"
 description: "How to request the Wasatch Front models: who to ask, what to agree to, and where to download."
 ---
 
-We share our models with consultants, partner agencies and researchers. Most people come here for the Travel Demand Model, so we start with that one.
+We share our models with consultants, partner agencies and researchers. Find the one you need below, then follow the steps if it is the Travel Demand Model.
 
-## Travel Demand Model
+## Which model do you need?
 
-The model lives in a private GitHub repository, so you will need a GitHub account and our approval.
+| Model | Version | How to get it |
+|---|---|---|
+| [Travel Demand Model](tdm.qmd) | **{{< meta tdm-current >}}** (version 10 in beta) | By request, [steps below](#request-the-travel-demand-model) |
+| [Real-Estate Market Model](remm.qmd) | **{{< meta remm-current >}}** | [Ask us](../contact/index.qmd) for a copy; the [source code](https://github.com/WFRCAnalytics/REMM-v3.0){target="_blank"} is public |
+| [Bike Demand Model](bdm.qmd) | Latest | [Download it](https://github.com/WFRCAnalytics/BDM-Utah-Bike-Demand-Model){target="_blank"}, no request needed; it also needs RSG's micromobility toolset |
+| Activity-Based Model | In development | Not available yet; work began in March 2026 and should take about three years |
 
-1. **Email us.** Write to [Suzie Swim](mailto:suzie.swim@wfrc.utah.gov), our data scientist who handles model requests. Tell us who you are, how you plan to use the model, and your GitHub username.
-2. **Read the release letter.** It is at the top of the repository page once you have access, and everyone who uses the model agrees to it. The main points are below.
-3. **Download a release.** On the repository's **Releases** page, pick a version and download **Source code** under **Assets**. You can also fork and clone the repository.
+## Request the Travel Demand Model
 
-Not sure which version? Use the current release, **{{< meta tdm-current >}}**, for any study that must follow adopted plans, unless we advise otherwise. Version 10 is still in beta. The [Travel Demand Model page](tdm.qmd#releases) lists every version with its documentation.
+### 1. Tell us about your project
 
-### What you agree to
+Email [Suzie Swim](mailto:suzie.swim@wfrc.utah.gov), our data scientist who handles model requests, with a few lines about who you are and what you hope to learn from the model. Please include your GitHub username, since the model lives in a private GitHub repository. If you don't have an account yet, you will need to create one.
 
-- **Talk to us or MAG before you apply the model**, especially a new release. We will go over your planned use and method, and check that you have the current version. Skipping this step can cost you your access.
-- **Don't pass the model on.** Send others to us or MAG so they get the current version and join the Model User Group email list.
-- **Keep track of your changes**, and mention them when you share results.
-- **Own your results.** You are responsible for how you apply the model and interpret what it produces.
-- **Tell us how it went.** We welcome feedback and ideas for improvements.
+### 2. Read the release letter
 
-This is a summary; the release letter itself has the full terms.
+You will find the release letter on the repository's front page. Please read it before you download anything, because using any version of the model means you accept it. The main points are:
 
-### Getting help
+- **Meet with us before you apply the model.** We encourage you to set up a meeting with us or MAG, in person or online, to go over your planned use, methods and questions, and to confirm you have the latest release. This matters most with a new release, and we may withdraw access if it is skipped.
+- **You are responsible for your results.** We provide the model in good faith as a best-effort product. Applying it appropriately and interpreting the output rests with you.
+- **You are welcome to modify it, at your own risk.** Keep a record of your changes, and disclose them whenever you share results.
+- **Send others to us.** Please don't redistribute the model. When people ask us or MAG directly, they get the current version, a chance to talk through technical questions, and a place on the Model User Group email list.
+- **Tell us how it performs.** We welcome feedback and requests for improvements.
 
-Once you have access, use the repository's **Discussions** for questions and troubleshooting, and **Issues** for bugs and feature requests. For anything else, email us or our partners at MAG, who co-develop the model.
+### 3. Download a release
 
-## Other models
+Open the repository's **Releases** page, choose a version and download **Source code** under **Assets**. You can also fork the repository and clone your fork to your computer.
 
-- **[Real-Estate Market Model](remm.qmd):** [ask us](../contact/index.qmd) for a copy of the current release, {{< meta remm-current >}}. The [source code](https://github.com/WFRCAnalytics/REMM-v3.0){target="_blank"} is public.
-- **[Bike Demand Model](bdm.qmd):** no request needed. Download it from the [public repository](https://github.com/WFRCAnalytics/BDM-Utah-Bike-Demand-Model){target="_blank"}. It also needs RSG's micromobility toolset.
-- **Activity-Based Model:** not available yet. Work began in March 2026 and should take about three years.
+::: {.callout-tip}
+## Which version?
+Use **{{< meta tdm-current >}}** for any study that must follow adopted plans, unless we advise otherwise. See [all versions and their documentation](tdm.qmd#releases).
+:::
 
-## Just need the data?
+### 4. Get help when you need it
 
-You can download these without asking:
+| For | Go to |
+|---|---|
+| Questions, ideas and troubleshooting | **Discussions** in the repository |
+| Bugs and feature requests | **Issues** in the repository |
+| Anything else | Email us or our partners at MAG, who co-develop the model |
+
+## Data you can download now
+
+No request needed for these:
 
 - [Socioeconomic forecasts](https://data.wfrc.utah.gov/){target="_blank"} from the 2023-2050 Regional Transportation Plan
 - [Traffic volume maps](https://unifiedplan.org/traffic-volume-map/){target="_blank"}
 - [Travel Demand Model documentation](https://wfrc.utah.gov/wftdm-docs/){target="_blank"}
 - Our [apps and maps](../explore/index.qmd) and [reports](../reports/index.qmd)
 
-Questions, or an email that bounced? Write to [analytics@wfrc.utah.gov](mailto:analytics@wfrc.utah.gov) or check our [Models and Forecasting page](https://wfrc.utah.gov/resources/models-and-forecasting/){target="_blank"} for current contacts.
+## Still stuck?
 
-*Last checked October 2026.*
+Email [analytics@wfrc.utah.gov](mailto:analytics@wfrc.utah.gov). If a staff email bounces, our [Models and Forecasting page](https://wfrc.utah.gov/resources/models-and-forecasting/){target="_blank"} has current contacts. This page was last checked in October 2026.
